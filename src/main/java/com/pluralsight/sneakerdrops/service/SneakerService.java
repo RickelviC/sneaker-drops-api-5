@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdropsapi5.service;
+package com.pluralsight.sneakerdrops.service;
 
 import com.pluralsight.sneakerdrops.data.BrandRepository;
 import com.pluralsight.sneakerdrops.data.SneakerRepository;

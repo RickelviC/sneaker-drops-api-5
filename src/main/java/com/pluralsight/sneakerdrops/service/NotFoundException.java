@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdropsapi5.service;
+package com.pluralsight.sneakerdrops.service;
 
 
 public class NotFoundException extends RuntimeException{

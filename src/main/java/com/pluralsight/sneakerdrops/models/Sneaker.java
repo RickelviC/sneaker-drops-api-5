@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdropsapi5.models;
+package com.pluralsight.sneakerdrops.models;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;

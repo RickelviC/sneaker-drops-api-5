@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdropsapi5.controllers;
+package com.pluralsight.sneakerdrops.controllers;
 
 
 
